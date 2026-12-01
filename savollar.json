@@ -1,0 +1,77 @@
+[
+  {
+    "savol": "O'zbekistonning poytaxti qaysi shahar?",
+    "variantlar": ["Samarqand", "Toshkent", "Buxoro", "Xiva"],
+    "javob": "B"
+  },
+  {
+    "savol": "Python dasturlash tilini kim yaratgan?",
+    "variantlar": ["Guido van Rossum", "Bill Geyts", "Linus Torvalds", "Dennis Ritchie"],
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonda len(\"salom\") nimani qaytaradi?",
+    "variantlar": ["4", "6", "5", "Xato beradi"],
+    "javob": "C"
+  },
+  {
+    "savol": "Quyosh tizimidagi eng katta sayyora qaysi?",
+    "variantlar": ["Saturn", "Yer", "Neptun", "Yupiter"],
+    "javob": "D"
+  },
+  {
+    "savol": "Amir Temur qaysi yilda tug'ilgan?",
+    "variantlar": ["1336", "1370", "1405", "1299"],
+    "javob": "A"
+  },
+  {
+    "savol": "Dunyodagi eng katta okean qaysi?",
+    "variantlar": ["Atlantika okeani", "Hind okeani", "Tinch okeani", "Shimoliy Muz okeani"],
+    "javob": "C"
+  },
+  {
+    "savol": "Suvning kimyoviy formulasi qanday?",
+    "variantlar": ["CO2", "H2O", "O2", "NaCl"],
+    "javob": "B"
+  },
+  {
+    "savol": "Alisher Navoiyning \"Xamsa\" asari nechta dostondan iborat?",
+    "variantlar": ["3", "4", "5", "7"],
+    "javob": "C"
+  },
+  {
+    "savol": "Pythonda ro'yxat (list) qaysi qavslar bilan yoziladi?",
+    "variantlar": ["( )", "{ }", "< >", "[ ]"],
+    "javob": "D"
+  },
+  {
+    "savol": "O'zbekistonda Mustaqillik kuni qaysi sanada nishonlanadi?",
+    "variantlar": ["8-dekabr", "1-sentabr", "21-mart", "9-may"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda 7 // 2 ifodasining natijasi nima?",
+    "variantlar": ["3.5", "3", "4", "1"],
+    "javob": "B"
+  },
+  {
+    "savol": "Inson tanasidagi eng katta organ qaysi?",
+    "variantlar": ["Jigar", "Yurak", "Teri", "O'pka"],
+    "javob": "C"
+  },
+  {
+    "savol": "Pythonda print(2 ** 3) nimani chiqaradi?",
+    "variantlar": ["6", "8", "9", "5"],
+    "javob": "B"
+  },
+  {
+    "savol": "Bir soatda necha soniya bor?",
+    "variantlar": ["360", "600", "3600", "6000"],
+    "javob": "C"
+  },
+  {
+    "savol": "Pythonda to'g'ri/noto'g'ri qiymatlar qaysi turga kiradi?",
+    "variantlar": ["int", "str", "bool", "float"],
+    "javob": "C"
+  }
+]
