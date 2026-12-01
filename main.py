@@ -2,7 +2,7 @@
 
 import sys
 
-from oyin import ism_sorash, oyinni_otkazish
+from oyin import ism_sorash, oyin_savollarini_tanlash, oyinni_otkazish
 from storage import FaylXatosi, rekord_qoshish, rekordlarni_yuklash, savollarni_yuklash
 
 
@@ -24,7 +24,7 @@ def rekordlarni_korsatish():
 
 def yangi_oyin():
     """Bitta o'yinni boshidan oxirigacha o'tkazadi va natijani rekordlarga yozadi."""
-    savollar = savollarni_yuklash()
+    savollar = oyin_savollarini_tanlash(savollarni_yuklash())
     ism = ism_sorash()
     print(f"\nOmad, {ism}! Jami {len(savollar)} ta savol.")
 

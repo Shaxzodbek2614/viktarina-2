@@ -7,6 +7,29 @@ from storage import HARFLAR
 # Har bir to'g'ri javob uchun beriladigan ball
 BALL_HAR_JAVOB = 10
 
+# Bitta o'yinda beriladigan savollar soni (bazada kamroq bo'lsa — hammasi beriladi)
+OYINDAGI_SAVOLLAR_SONI = 10
+
+
+def variantlarni_aralashtirish(savol):
+    """Savol nusxasini variantlari aralashgan holda qaytaradi; to'g'ri javob harfi ham yangilanadi.
+
+    Asl savol o'zgartirilmaydi, shuning uchun keyingi o'yinlarda ham to'g'ri ishlaydi.
+    """
+    togri_matn = savol["variantlar"][HARFLAR.index(savol["javob"].upper())]
+    aralash_variantlar = random.sample(savol["variantlar"], len(savol["variantlar"]))
+    return {
+        "savol": savol["savol"],
+        "variantlar": aralash_variantlar,
+        "javob": HARFLAR[aralash_variantlar.index(togri_matn)],
+    }
+
+
+def oyin_savollarini_tanlash(savollar):
+    """Bazadan tasodifiy savollarni tanlaydi va har birining variantlarini aralashtiradi."""
+    soni = min(OYINDAGI_SAVOLLAR_SONI, len(savollar))
+    return [variantlarni_aralashtirish(savol) for savol in random.sample(savollar, soni)]
+
 
 def javob_sorash(variantlar_soni):
     """Foydalanuvchidan javob so'raydi va variant indeksini (0, 1, ...) qaytaradi.
@@ -41,12 +64,11 @@ def savolni_korsatish(savol, raqam, jami):
 
 
 def oyinni_otkazish(savollar):
-    """Barcha savollarni aralash tartibda beradi va natijani lug'at ko'rinishida qaytaradi."""
-    aralash_savollar = random.sample(savollar, len(savollar))
-    jami = len(aralash_savollar)
+    """Berilgan savollarni ketma-ket so'raydi va natijani lug'at ko'rinishida qaytaradi."""
+    jami = len(savollar)
     togri_javoblar = 0
 
-    for raqam, savol in enumerate(aralash_savollar, start=1):
+    for raqam, savol in enumerate(savollar, start=1):
         savolni_korsatish(savol, raqam, jami)
 
         tanlangan = javob_sorash(len(savol["variantlar"]))

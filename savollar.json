@@ -73,5 +73,280 @@
     "savol": "Pythonda to'g'ri/noto'g'ri qiymatlar qaysi turga kiradi?",
     "variantlar": ["int", "str", "bool", "float"],
     "javob": "C"
+  },
+  {
+    "savol": "Samarqand shahri qaysi daryo bo'yida joylashgan?",
+    "variantlar": ["Amudaryo", "Sirdaryo", "Zarafshon", "Chirchiq"],
+    "javob": "C"
+  },
+  {
+    "savol": "O'zbekistonda nechta viloyat bor?",
+    "variantlar": ["10", "12", "14", "13"],
+    "javob": "B"
+  },
+  {
+    "savol": "O'zbekiston Konstitutsiyasi qachon qabul qilingan?",
+    "variantlar": ["1991-yil 31-avgust", "1992-yil 8-dekabr", "1993-yil 1-sentabr", "1990-yil 20-iyun"],
+    "javob": "B"
+  },
+  {
+    "savol": "O'zbekiston bayrog'ida nechta yulduz bor?",
+    "variantlar": ["7", "10", "12", "14"],
+    "javob": "C"
+  },
+  {
+    "savol": "\"Tib qonunlari\" asarining muallifi kim?",
+    "variantlar": ["Ibn Sino", "Al-Beruniy", "Al-Xorazmiy", "Al-Farg'oniy"],
+    "javob": "A"
+  },
+  {
+    "savol": "\"Algoritm\" so'zi qaysi olimning nomidan kelib chiqqan?",
+    "variantlar": ["Ibn Sino", "Mirzo Ulug'bek", "Al-Beruniy", "Al-Xorazmiy"],
+    "javob": "D"
+  },
+  {
+    "savol": "\"Boburnoma\" asarining muallifi kim?",
+    "variantlar": ["Alisher Navoiy", "Zahiriddin Muhammad Bobur", "Amir Temur", "Mirzo Ulug'bek"],
+    "javob": "B"
+  },
+  {
+    "savol": "Mirzo Ulug'bek rasadxonasi qaysi shaharda joylashgan?",
+    "variantlar": ["Buxoro", "Toshkent", "Samarqand", "Xiva"],
+    "javob": "C"
+  },
+  {
+    "savol": "\"O'tkan kunlar\" romanining muallifi kim?",
+    "variantlar": ["Cho'lpon", "Oybek", "G'afur G'ulom", "Abdulla Qodiriy"],
+    "javob": "D"
+  },
+  {
+    "savol": "Amir Temur maqbarasi qanday nomlanadi?",
+    "variantlar": ["Go'ri Amir", "Registon", "Shohi Zinda", "Ark"],
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekistonning eng baland tog' cho'qqisi qaysi?",
+    "variantlar": ["Chimyon", "Hazrati Sulton", "Katta Chimyon", "Bobotog'"],
+    "javob": "B"
+  },
+  {
+    "savol": "O'zbekistonning pul birligi nima?",
+    "variantlar": ["Tenge", "Somoniy", "So'm", "Manat"],
+    "javob": "C"
+  },
+  {
+    "savol": "Navro'z bayrami qaysi sanada nishonlanadi?",
+    "variantlar": ["21-mart", "1-yanvar", "9-may", "1-iyun"],
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi sayyora \"Qizil sayyora\" deb ataladi?",
+    "variantlar": ["Venera", "Yupiter", "Merkuriy", "Mars"],
+    "javob": "D"
+  },
+  {
+    "savol": "Yerga eng yaqin yulduz qaysi?",
+    "variantlar": ["Sirius", "Quyosh", "Qutb yulduzi", "Vega"],
+    "javob": "B"
+  },
+  {
+    "savol": "Yorug'likning vakuumdagi tezligi taxminan qancha?",
+    "variantlar": ["300 000 km/s", "30 000 km/s", "3 000 km/s", "3 000 000 km/s"],
+    "javob": "A"
+  },
+  {
+    "savol": "Katta yoshli odam tanasida nechta suyak bor?",
+    "variantlar": ["186", "206", "226", "300"],
+    "javob": "B"
+  },
+  {
+    "savol": "Odam yuragi nechta kameradan iborat?",
+    "variantlar": ["2", "3", "4", "5"],
+    "javob": "C"
+  },
+  {
+    "savol": "Fotosintez jarayonida o'simliklar havodan qaysi gazni yutadi?",
+    "variantlar": ["Kislorod", "Azot", "Vodorod", "Karbonat angidrid (CO2)"],
+    "javob": "D"
+  },
+  {
+    "savol": "Oddiy bosimda suv necha gradusda qaynaydi?",
+    "variantlar": ["90 °C", "100 °C", "110 °C", "120 °C"],
+    "javob": "B"
+  },
+  {
+    "savol": "\"Fe\" qaysi kimyoviy elementning belgisi?",
+    "variantlar": ["Temir", "Ftor", "Fosfor", "Oltin"],
+    "javob": "A"
+  },
+  {
+    "savol": "\"Au\" qaysi kimyoviy elementning belgisi?",
+    "variantlar": ["Kumush", "Alyuminiy", "Oltin", "Mis"],
+    "javob": "C"
+  },
+  {
+    "savol": "Butun olam tortishish qonunini kim kashf etgan?",
+    "variantlar": ["Albert Eynshteyn", "Galileo Galiley", "Isaak Nyuton", "Nikola Tesla"],
+    "javob": "C"
+  },
+  {
+    "savol": "Telefonni kim ixtiro qilgan?",
+    "variantlar": ["Tomas Edison", "Aleksandr Bell", "Nikola Tesla", "Samuel Morze"],
+    "javob": "B"
+  },
+  {
+    "savol": "Dunyodagi eng katta materik qaysi?",
+    "variantlar": ["Afrika", "Shimoliy Amerika", "Antarktida", "Yevroosiyo"],
+    "javob": "D"
+  },
+  {
+    "savol": "Dunyodagi eng baland tog' cho'qqisi qaysi?",
+    "variantlar": ["Everest (Jomolungma)", "Elbrus", "Kilimanjaro", "Monblan"],
+    "javob": "A"
+  },
+  {
+    "savol": "Maydoni bo'yicha dunyodagi eng katta davlat qaysi?",
+    "variantlar": ["Xitoy", "AQSH", "Rossiya", "Kanada"],
+    "javob": "C"
+  },
+  {
+    "savol": "Yaponiyaning poytaxti qaysi shahar?",
+    "variantlar": ["Osaka", "Tokio", "Kioto", "Seul"],
+    "javob": "B"
+  },
+  {
+    "savol": "Avstraliyaning poytaxti qaysi shahar?",
+    "variantlar": ["Sidney", "Melburn", "Kanberra", "Pert"],
+    "javob": "C"
+  },
+  {
+    "savol": "Quruqlikdagi eng tez yuguradigan hayvon qaysi?",
+    "variantlar": ["Gepard", "Sher", "Ot", "Antilopa"],
+    "javob": "A"
+  },
+  {
+    "savol": "7 × 8 nechaga teng?",
+    "variantlar": ["54", "56", "58", "64"],
+    "javob": "B"
+  },
+  {
+    "savol": "Uchburchak ichki burchaklarining yig'indisi necha gradus?",
+    "variantlar": ["90°", "360°", "270°", "180°"],
+    "javob": "D"
+  },
+  {
+    "savol": "144 ning kvadrat ildizi nechaga teng?",
+    "variantlar": ["11", "12", "14", "16"],
+    "javob": "B"
+  },
+  {
+    "savol": "Eng kichik tub son qaysi?",
+    "variantlar": ["0", "1", "2", "3"],
+    "javob": "C"
+  },
+  {
+    "savol": "Kabisa yilida fevral oyi necha kun bo'ladi?",
+    "variantlar": ["28", "29", "30", "31"],
+    "javob": "B"
+  },
+  {
+    "savol": "Rim raqamlarida \"X\" nechani bildiradi?",
+    "variantlar": ["5", "10", "50", "100"],
+    "javob": "B"
+  },
+  {
+    "savol": "Kamalakda nechta rang bor?",
+    "variantlar": ["5", "6", "7", "8"],
+    "javob": "C"
+  },
+  {
+    "savol": "Shaxmat taxtasida nechta katak bor?",
+    "variantlar": ["36", "49", "64", "81"],
+    "javob": "C"
+  },
+  {
+    "savol": "Futbolda bir jamoadan maydonda nechta o'yinchi o'ynaydi?",
+    "variantlar": ["9", "10", "11", "12"],
+    "javob": "C"
+  },
+  {
+    "savol": "Olimpiya ramzida nechta halqa bor?",
+    "variantlar": ["4", "5", "6", "7"],
+    "javob": "B"
+  },
+  {
+    "savol": "\"Hamlet\" asarining muallifi kim?",
+    "variantlar": ["Lev Tolstoy", "Viktor Gyugo", "Charlz Dikkens", "Uilyam Shekspir"],
+    "javob": "D"
+  },
+  {
+    "savol": "1 bayt necha bitga teng?",
+    "variantlar": ["4", "8", "16", "1024"],
+    "javob": "B"
+  },
+  {
+    "savol": "HTML nimaning qisqartmasi?",
+    "variantlar": ["HyperText Markup Language", "High Tech Modern Language", "Home Tool Markup Language", "Hyperlink Text Making Language"],
+    "javob": "A"
+  },
+  {
+    "savol": "Kompyuterda CPU nima?",
+    "variantlar": ["Operativ xotira", "Qattiq disk", "Markaziy protsessor", "Videokarta"],
+    "javob": "C"
+  },
+  {
+    "savol": "Pythonda funksiya qaysi kalit so'z bilan e'lon qilinadi?",
+    "variantlar": ["func", "def", "function", "fn"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda type(\"5\") nimani qaytaradi?",
+    "variantlar": ["<class 'int'>", "<class 'float'>", "<class 'str'>"],
+    "javob": "C"
+  },
+  {
+    "savol": "Pythonda bir qatorli izoh qaysi belgi bilan boshlanadi?",
+    "variantlar": ["//", "#", "--", "/*"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda [1, 2, 3][-1] nimani qaytaradi?",
+    "variantlar": ["1", "3", "Xato beradi", "-1"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda \"ab\" * 3 nimaga teng?",
+    "variantlar": ["\"ab3\"", "\"ababab\"", "Xato beradi", "\"aaabbb\""],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda 10 % 3 ifodasining natijasi nima?",
+    "variantlar": ["3", "1", "0", "3.33"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda lug'at (dict) qaysi qavslar bilan yoziladi?",
+    "variantlar": ["[ ]", "( )", "{ }", "< >"],
+    "javob": "C"
+  },
+  {
+    "savol": "Pythonda bool(0) nimani qaytaradi?",
+    "variantlar": ["True", "False", "0", "None"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda len([1, [2, 3], 4]) nimani qaytaradi?",
+    "variantlar": ["2", "3", "4", "5"],
+    "javob": "B"
+  },
+  {
+    "savol": "Pythonda tsikldan darhol chiqish uchun qaysi kalit so'z ishlatiladi?",
+    "variantlar": ["exit", "stop", "continue", "break", "return"],
+    "javob": "D"
+  },
+  {
+    "savol": "Pythonda range(5) nechta son hosil qiladi?",
+    "variantlar": ["4", "5", "6"],
+    "javob": "B"
   }
 ]
